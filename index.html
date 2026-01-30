@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApplication</title>
+    <link rel="stylesheet" href="WhetherApplication.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="WhetherApplication.js" defer></script>
+</head>
+<body>
+    <div id="weather_application_container">
+        <div id="weather_application_main_container">
+            <div id="search_container">
+                <input type="text" name="Search" id="search_inputbox" placeholder="Search City">
+                <span id="search_icon_container">
+                    <i class="fa-solid fa-magnifying-glass" id="search_icon"></i>
+                </span>
+            </div>
+            <div id="location_cityname_container">
+                <span id="location_icon_container">
+                    <i class="fa-solid fa-location-dot" id="location_icon"></i>
+                </span>
+                <h1 id="cityname_heading">City</h1>
+            </div>
+            <div id="climate_status_container">
+                <img src="assets/WeatherSunny.png" alt="Sunny" id="climate_image">
+                <h1 id="climate_status_heading" class="climate_temperature"></h1>
+                <span id="climate_status_temperature" class="climate_temperature">Temp<sup>o</sup>c</span>
+            </div>
+            <div id="humidity_wind_container">
+                <div id="humidity_container" class="humidity_wind_containers">Humidity</div>
+                <div id="wind_container" class="humidity_wind_containers">WindSpeed</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
